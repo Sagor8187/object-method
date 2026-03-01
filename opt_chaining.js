@@ -5,5 +5,7 @@ let job = {
     location: "Dhaka"
   }
 }
-
-console.log(job?.company?.location?.ja)
+console.log(job.company.location)
+// output-> Dhaka
+console.log(job.company.location?.home)
+ //output-> undefined not an error because of optional chaining operator (?.)
